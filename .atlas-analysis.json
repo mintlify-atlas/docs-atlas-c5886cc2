@@ -1,0 +1,115 @@
+{
+  "projectType": "saas",
+  "projectName": "Fynt",
+  "projectDescription": "Self-hostable workflow automation platform with visual node editor for building multi-step automations.",
+  "theme": "palm",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/manual-setup",
+              "deployment/environment-variables",
+              "deployment/runtime-modes"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/workflow-builder",
+              "features/node-types",
+              "features/credentials",
+              "features/executions",
+              "features/webhooks",
+              "features/scheduled-workflows"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/monorepo-structure",
+              "architecture/tech-stack"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "tRPC API",
+            "pages": [
+              "api/overview",
+              "api/workflows",
+              "api/credentials",
+              "api/executions"
+            ]
+          },
+          {
+            "group": "Database",
+            "pages": [
+              "api/database/schema",
+              "api/database/models"
+            ]
+          },
+          {
+            "group": "WebSocket",
+            "pages": [
+              "api/websocket/realtime-events"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Visual workflow builder with drag-and-drop node editor",
+    "Multi-step automation with AI integrations (OpenAI, Anthropic, Gemini)",
+    "Webhook triggers and scheduled cron workflows",
+    "Real-time execution streaming via WebSockets",
+    "Distributed job queue with BullMQ and Redis",
+    "End-to-end credential encryption with AES-256-GCM",
+    "Self-hostable with Docker or manual deployment",
+    "Integration nodes for GitHub, Slack, Discord, Notion",
+    "Conditional logic and data transformation nodes",
+    "Usage tracking and user management"
+  ],
+  "publicApiSurface": [
+    "tRPC Router: workflow.create",
+    "tRPC Router: workflow.update",
+    "tRPC Router: workflow.delete",
+    "tRPC Router: workflow.list",
+    "tRPC Router: workflow.getById",
+    "tRPC Router: execution.execute",
+    "tRPC Router: execution.getByWorkflowId",
+    "tRPC Router: execution.getById",
+    "tRPC Router: credentials.create",
+    "tRPC Router: credentials.update",
+    "tRPC Router: credentials.delete",
+    "tRPC Router: credentials.list",
+    "Webhook API: POST /api/webhook/[workflowId]",
+    "WebSocket: /execution-stream",
+    "Database Model: User",
+    "Database Model: Workflow",
+    "Database Model: WorkflowRun",
+    "Database Model: NodeRun",
+    "Database Model: Credentials",
+    "Database Model: Trigger",
+    "Database Model: Action"
+  ]
+}
